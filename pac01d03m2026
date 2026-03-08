@@ -1,0 +1,10 @@
+# Step 1: Create a tuple (a tuple is like a list, but it cannot be changed)
+my_tuple = (1, 2, 3, 4, 5)
+
+# Step 2: Convert the tuple into a list
+# We use the built-in list() function to do this
+my_list = list(my_tuple)
+
+# Step 3: Print both to see the difference
+print("This is the tuple:", my_tuple)
+print("This is the list:", my_list)
